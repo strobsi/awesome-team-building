@@ -45,6 +45,7 @@ _Games, social games or fun games which can be played good together_
 - [Curvytron 2](https://curvytron2.com/) - Steer a trail around a 3D arena and be the last one alive.
 - [Dehemoon](https://dehemoon.org/) - Real-time 2.5D medieval strategy MMO (inspired by Travian & Age of Empires) where friends and teams form alliances, build villages, and wage cooperative wars in the browser with zero download.
 - [GeoTastic](https://geotastic.net/) - Play geoguessing
+- [GIF Mania](https://gifmania.app/work) - Everyone answers a prompt with a GIF from their phone and the group votes on the best one. Free, runs in the browser, 3-20 players, works over a screen share.
 - [PowerPointKaraoke](https://kapopo.de/spielen.html) - Present slides you never heard off.
 - [SecretHitler](https://secret-hitler.com/) - Just like werewolf, but with Hitler.
 - [Powerline](http://powerline.io/) - Snake - together with friends. 
